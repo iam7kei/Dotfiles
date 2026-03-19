@@ -1,5 +1,5 @@
 return {
-  "echasnovski/mini.surround",
+  "nvim-mini/nvim.mini",
   version = "*", -- Latest stable version
   event = "VeryLazy", -- Lazy load after startup
   opts = {

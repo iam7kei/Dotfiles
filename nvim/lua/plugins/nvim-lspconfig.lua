@@ -3,11 +3,10 @@ return {
   dependencies = {
     "jose-elias-alvarez/typescript.nvim",
     init = function()
-      require("lazyvim.util").lsp.on_attach(function(_, buffer)
-          -- stylua: ignore
-          vim.keymap.set( "n", "<leader>co", "TypescriptOrganizeImports", { buffer = buffer, desc = "Organize Imports" })
-        vim.keymap.set("n", "<leader>cR", "TypescriptRenameFile", { desc = "Rename File", buffer = buffer })
-      end)
+      vim.lsp.config("ts_ls", {
+        flags = { debounce_text_changes = 300 },
+      })
+      vim.lsp.enable({ "ts_ls" })
     end,
   },
   ---@class PluginLspOpts

@@ -1,5 +1,5 @@
 return {
-  "nvim-treesitter/nvim-treesitter",
+  "nvim-mini/nvim-treesitter",
   opts = {
     ensure_installed = {
       "javascript",
